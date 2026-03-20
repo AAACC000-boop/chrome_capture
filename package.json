@@ -1,0 +1,16 @@
+{
+  "name": "quick-capture",
+  "version": "1.0.0",
+  "description": "Chrome extension for quick capture of text, images and links",
+  "scripts": {
+    "build": "esbuild src/background.ts --bundle --outfile=dist/background.js --format=iife --platform=browser && esbuild src/content.ts --bundle --outfile=dist/content.js --format=iife --platform=browser && esbuild src/popup.ts --bundle --outfile=dist/popup.js --format=iife --platform=browser && copyfiles -f src/*.html dist/ && copyfiles -f src/*.css dist/ && copyfiles -f public/manifest.json dist/ && copyfiles -f public/icons/*.png dist/icons/",
+    "watch": "esbuild src/background.ts src/content.ts src/popup.ts --bundle --outdir=dist --format=iife --platform=browser --watch",
+    "generate-icons": "node scripts/generate-icons.js"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "copyfiles": "^2.4.1",
+    "esbuild": "^0.20.2",
+    "typescript": "^5.4.5"
+  }
+}
