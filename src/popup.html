@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>速记</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>速记</h1>
+      <div class="header-actions">
+        <button id="exportBtn" class="btn btn-secondary" title="导出JSON">导出</button>
+        <button id="clearBtn" class="btn btn-danger" title="清空所有">清空</button>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <input type="text" id="searchInput" class="search-input" placeholder="搜索内容...">
+      <select id="typeFilter" class="type-filter">
+        <option value="all">全部</option>
+        <option value="text">文本</option>
+        <option value="image">图片</option>
+        <option value="link">链接</option>
+      </select>
+    </div>
+
+    <div id="itemList" class="item-list">
+      <div class="loading">加载中...</div>
+    </div>
+
+    <div id="emptyState" class="empty-state" style="display: none;">
+      <p>暂无保存内容</p>
+      <p class="hint">选中文本、图片或链接后右键选择"保存到速记"</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
