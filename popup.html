@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>速记助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">速记助手</h1>
+      <div class="stats" id="stats">
+        <span class="stat-item">总计: <strong id="total-count">0</strong></span>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="text">文本</button>
+        <button class="filter-btn" data-filter="link">链接</button>
+        <button class="filter-btn" data-filter="image">图片</button>
+      </div>
+      
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="搜索内容..." />
+        <button id="search-btn">🔍</button>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="export-btn" class="btn btn-primary">导出 JSON</button>
+      <button id="clear-btn" class="btn btn-danger">清空全部</button>
+    </div>
+
+    <div class="notes-list" id="notes-list">
+      <div class="empty-state" id="empty-state">
+        <p>暂无保存的内容</p>
+        <p class="hint">选中文本、图片或链接，右键点击"保存到速记"</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="dist/popup.js"></script>
+</body>
+</html>

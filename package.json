@@ -1,0 +1,23 @@
+{
+  "name": "quick-note-chrome-extension",
+  "version": "1.0.0",
+  "description": "快速保存选中的文本、图片、链接的Chrome扩展",
+  "scripts": {
+    "build": "tsc && npm run generate-icons",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "generate-icons": "node scripts/generate-icons.js"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "sharp": "^0.33.0",
+    "typescript": "^5.4.0"
+  },
+  "keywords": [
+    "chrome-extension",
+    "typescript",
+    "manifest-v3",
+    "quick-note"
+  ],
+  "license": "MIT"
+}
