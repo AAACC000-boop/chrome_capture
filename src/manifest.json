@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "速记 - 网页内容快速保存",
+  "version": "1.0.0",
+  "description": "快速保存网页中的文本、图片、链接，并记录上下文信息",
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "notifications",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  }
+}
